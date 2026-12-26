@@ -1,6 +1,6 @@
 # Brackenmere Valley
 
-A first-person farming game set in the Merelands. Tend a garden on the lakeshore, help your neighbors restore the mill, fish in the tarn and follow the paths across the mountains to Brookstead.
+A first-person farming game set in the Merelands. Tend a garden on the lakeshore, help your neighbors restore the mill, fish in the tarn and follow the eastern track across the river to Brookstead.
 
 **Windows 10 or 11, 64-bit** · Direct3D 11 · Single player and experimental online co-op
 
@@ -8,11 +8,11 @@ A first-person farming game set in the Merelands. Tend a garden on the lakeshore
 
 [Download the Windows launcher](https://github.com/CaleMediaDev/brackenmere-valley/releases/latest/download/BrackenmereLauncher.exe) or [get the portable ZIP](https://github.com/CaleMediaDev/brackenmere-valley/releases/latest/download/Brackenmere-Windows.zip). For the ZIP, extract the entire folder and open Brackenmere.exe. Read PLAY.txt for controls and CREDITS.txt for the asset credits.
 
-The launcher checks for a signed release on startup. It installs per user, without an administrator account. Hold Shift as the launcher opens to choose an installed version. You can play an installed farm offline. The preview has no Windows publisher certificate. Check the [release checksums](https://github.com/CaleMediaDev/brackenmere-valley/releases/latest/download/SHA256SUMS.txt) before running a downloaded file.
+The launcher checks for a signed release on startup. It installs per user, without an administrator account. Hold Shift as the launcher opens to choose an installed version. You can play an installed farm offline. All installed versions share the same farm. Before saving from an older version, close the game and back up `%LOCALAPPDATA%\Brackenmere\Saved`. The preview has no Windows publisher certificate. Check the [release checksums](https://github.com/CaleMediaDev/brackenmere-valley/releases/latest/download/SHA256SUMS.txt) before running a downloaded file.
 
 ## Your first spring
 
-Walk with WASD, look with the mouse, and use E or left click on the highlighted bed. Pick a radish, sow a seed and water it. Sell produce to Orla or take a fishing trip to the pier. M opens the map and J opens the journal. The game supports Xbox-style controllers. Select Low, Medium or High in the pause menu.
+Walk with WASD, look with the mouse, and use E or left click on the highlighted bed. Pick a radish, sow a seed and water it. Sell produce to Orla or take a fishing trip to the pier. M opens the map and J opens the journal. The game supports Xbox-style controllers. Open Settings in the pause menu to select Low, Medium or High. On a laptop with integrated graphics, start with Low.
 
 ## Play with friends
 
